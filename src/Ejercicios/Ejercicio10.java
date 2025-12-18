@@ -1,6 +1,7 @@
 package Ejercicios;
 //esta es una prueba
 import java.util.Scanner;
+//esta es una prueba2
 
 public class Ejercicio10 {
 
